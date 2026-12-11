@@ -23,6 +23,16 @@ Six experiments isolate the variables: standardisation alone is worth 26 points 
 **[DiabetesMellitus](https://github.com/FaresElgharabawy/DiabetesMellitus)** - diabetes classifier on 100,000 tabular patient records, comparing shallow, deep and wide MLPs.
 The deep model wins at 91.56%, with 61 false positives on 8,000 healthy patients.
 
+## Coursework
+
+| Course | Where it shows up |
+|---|---|
+| Image Processing | [dip-photo-editor](https://github.com/FaresElgharabawy/dip-photo-editor) |
+| Machine Learning, Neural Networks | [DiabetesMellitus](https://github.com/FaresElgharabawy/DiabetesMellitus), [HumanFaceEmotions](https://github.com/FaresElgharabawy/HumanFaceEmotions) |
+| Natural Language Processing | [class-chat-digest](https://github.com/FaresElgharabawy/class-chat-digest) |
+
+Also: Artificial Intelligence, Data Structures, Design and Analysis of Algorithms, Object-Oriented Programming, Structured Programming, Operating Systems, Computer Networks, Computer Architecture and Organization, Logic Design, Discrete Mathematics, Statistics, Differential Equations and Numerical Analysis, Analytical Geometry and Calculus I, Mathematics II.
+
 ## Currently
 
-Working through Digital Image Processing (CSE 281).
+Working through Digital Image Processing, and building out the projects above.
