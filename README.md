@@ -1,4 +1,4 @@
-I build small, well-tested Python projects in image processing and machine learning.
+AI Engineering student in Cairo. Machine learning, computer vision and NLP, built end to end in Python.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
